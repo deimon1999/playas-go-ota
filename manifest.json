@@ -1,11 +1,10 @@
 {
-  "version": "1.2.0",
+  "version": "1.2.1",
   "date": "2026-12-26",
   "changelog": [
-    "Gráficos cel-shading mejorados (contornos por normales, agua con niebla y sol)",
-    "Mejor compatibilidad Android 11-15, icono adaptativo y vibración háptica",
-    "Modo foto con pellizco zoom y nuevos filtros, contador de FPS opcional",
-    "Sistema de actualizaciones incrementales OTA desde GitHub"
+    "Rendimiento: omite recalcular sombras mientras el juego está en pausa o menús",
+    "Rendimiento: espacia sombras +2 frames automáticamente bajo carga térmica",
+    "Rendimiento: evita recorrer toda la escena al cambiar ajustes no gráficos"
   ],
   "files": [
     {
@@ -20,8 +19,8 @@
     },
     {
       "path": "dist/bundle.js",
-      "sha256": "e30b5433501610bc5ec02d5ad4ea8253e0d2ad7f9b7f8a1e3127c86318c94bad",
-      "size": 2924406
+      "sha256": "945cd63415ee0c1df1908f107f2255725461e71267028e09b37a1893e6c1ed2b",
+      "size": 2925683
     },
     {
       "path": "assets/audio/radio_chicha.mp3",

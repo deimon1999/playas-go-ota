@@ -1,4 +1,4 @@
-// ../../../../tmp/playas-check/node_modules/three/build/three.core.js
+// node_modules/three/build/three.core.js
 var REVISION = "186";
 var CullFaceNone = 0;
 var CullFaceBack = 1;
@@ -22557,7 +22557,7 @@ if (typeof window !== "undefined") {
   }
 }
 
-// ../../../../tmp/playas-check/node_modules/three/build/three.module.js
+// node_modules/three/build/three.module.js
 function WebGLAnimation() {
   let context = null;
   let isAnimating = false;
@@ -34055,7 +34055,7 @@ var WebGLRenderer = class {
   }
 };
 
-// src/compat/platform.js
+// ../../home/antigravity/deimon1999/Playas-Go/src/compat/platform.js
 var HOST_STORAGE_TIMEOUT_MS = 2e3;
 var timedOutStorages = /* @__PURE__ */ new WeakSet();
 function getPillowfort() {
@@ -34215,7 +34215,7 @@ function setTouchControls(controls) {
   }
 }
 
-// ../../../../tmp/playas-check/node_modules/three/examples/jsm/utils/BufferGeometryUtils.js
+// node_modules/three/examples/jsm/utils/BufferGeometryUtils.js
 function toTrianglesDrawMode(geometry, drawMode) {
   if (drawMode === TrianglesDrawMode) {
     console.warn("THREE.BufferGeometryUtils.toTrianglesDrawMode(): Geometry already defined as triangles.");
@@ -34270,7 +34270,7 @@ function toTrianglesDrawMode(geometry, drawMode) {
   }
 }
 
-// ../../../../tmp/playas-check/node_modules/three/examples/jsm/utils/SkeletonUtils.js
+// node_modules/three/examples/jsm/utils/SkeletonUtils.js
 function clone(source) {
   const sourceLookup = /* @__PURE__ */ new Map();
   const cloneLookup = /* @__PURE__ */ new Map();
@@ -34300,7 +34300,7 @@ function parallelTraverse(a, b, callback) {
   }
 }
 
-// ../../../../tmp/playas-check/node_modules/three/examples/jsm/loaders/GLTFLoader.js
+// node_modules/three/examples/jsm/loaders/GLTFLoader.js
 var GLTFLoader = class extends Loader {
   /**
    * Constructs a new glTF loader.
@@ -36873,7 +36873,7 @@ function addPrimitiveAttributes(geometry, primitiveDef, parser) {
   });
 }
 
-// src/types.ts
+// ../../home/antigravity/deimon1999/Playas-Go/src/types.ts
 function roundCash(amount) {
   return Math.round(amount * 100) / 100;
 }
@@ -36885,7 +36885,7 @@ function formatCash(amount, forceDecimals = false) {
   return `$${Math.round(clean)}`;
 }
 
-// src/worldData.ts
+// ../../home/antigravity/deimon1999/Playas-Go/src/worldData.ts
 var WORLD_MIN_X = -176;
 var WORLD_MAX_X = 578;
 var WORLD_MIN_Z = -204;
@@ -39603,7 +39603,7 @@ var CITY_POIS = [
   { id: "poi_contrarreloj", name: "Contrarreloj Circuito Turbo", category: "Velocidad", icon: "\u23F1\uFE0F", color: "#facc15", x: 96, z: 272.5 }
 ];
 
-// src/celMaterials.ts
+// ../../home/antigravity/deimon1999/Playas-Go/src/celMaterials.ts
 var cachedToonGradient = null;
 var cachedOutlineMat = null;
 var cachedNormalOutlineMat = null;
@@ -41146,7 +41146,7 @@ function createGarbageTruckLiveryTexture(primaryHex = "#16a34a", label = "ASEO P
   return tex;
 }
 
-// src/neighborhoodSystems.ts
+// ../../home/antigravity/deimon1999/Playas-Go/src/neighborhoodSystems.ts
 var INK_MAT = new MeshBasicMaterial({ color: "#14121d", side: BackSide });
 function addInk(mesh, scale = 1.06) {
   const out = new Mesh(mesh.geometry, INK_MAT);
@@ -41886,7 +41886,7 @@ var NeighborhoodSystemsManager = class {
   }
 };
 
-// src/coastalLifeExtras.ts
+// ../../home/antigravity/deimon1999/Playas-Go/src/coastalLifeExtras.ts
 var INK_MAT2 = new MeshBasicMaterial({ color: "#14121d", side: BackSide });
 function addInk2(mesh, scale = 1.06) {
   const out = new Mesh(mesh.geometry, INK_MAT2);
@@ -43062,7 +43062,7 @@ var CoastalLifeExtrasManager = class {
   }
 };
 
-// src/coastalEcosystem.ts
+// ../../home/antigravity/deimon1999/Playas-Go/src/coastalEcosystem.ts
 var INK_MAT3 = new MeshBasicMaterial({ color: "#14121d", side: BackSide });
 function addInk3(mesh, scale = 1.07) {
   const out = new Mesh(mesh.geometry, INK_MAT3);
@@ -43811,7 +43811,7 @@ var CoastalEcosystemManager = class {
   }
 };
 
-// src/urbanPropsAndLandmarks.ts
+// ../../home/antigravity/deimon1999/Playas-Go/src/urbanPropsAndLandmarks.ts
 var INK_MAT4 = new MeshBasicMaterial({ color: "#14121d", side: BackSide });
 function addInk4(mesh, scale = 1.05) {
   const out = new Mesh(mesh.geometry, INK_MAT4);
@@ -44377,7 +44377,7 @@ var UrbanPropsAndLandmarksManager = class {
   }
 };
 
-// src/shopData.ts
+// ../../home/antigravity/deimon1999/Playas-Go/src/shopData.ts
 var RIDER_HIRE_COSTS = [120, 240, 400, 600];
 var OUTFIT_CATALOG = [
   {
@@ -44991,7 +44991,7 @@ var EXTRA_ORDER_VARIETY = [
   { category: "clandestino", item: "Malet\xEDn de Vinilos Raros \u2605", rewardMult: 1.38, hot: true }
 ];
 
-// src/vehicleCustom.ts
+// ../../home/antigravity/deimon1999/Playas-Go/src/vehicleCustom.ts
 var PRIMARY_PAINT_CATALOG = [
   { id: "p_mango", name: "Amarillo Mango", hex: "#ffbe0b", price: 0 },
   { id: "p_coral", name: "Rojo Coral", hex: "#ff4d3d", price: 60 },
@@ -45463,7 +45463,7 @@ function applyVehicleCustomization(root, kind, custom) {
   root.add(vis);
 }
 
-// src/characterRig.ts
+// ../../home/antigravity/deimon1999/Playas-Go/src/characterRig.ts
 function extractCharacterRig(model) {
   const torso = model.getObjectByName("Torso") ?? null;
   const head = model.getObjectByName("Head") ?? null;
@@ -45944,7 +45944,7 @@ function animateCharacterRig(rig, mode, phase, simTime, seed = 0, steer = 0) {
   }
 }
 
-// src/cityBuilder.ts
+// ../../home/antigravity/deimon1999/Playas-Go/src/cityBuilder.ts
 function createSoccerBallTexture() {
   const c = document.createElement("canvas");
   c.width = 128;
@@ -50996,7 +50996,7 @@ function buildCoastalCity(scene, templates) {
   };
 }
 
-// src/compat/audio.js
+// ../../home/antigravity/deimon1999/Playas-Go/src/compat/audio.js
 function clamp01(v) {
   return Number.isFinite(v) ? Math.min(1, Math.max(0, v)) : 0;
 }
@@ -51329,7 +51329,7 @@ function createAudio(options = {}) {
   };
 }
 
-// src/audioSystem.ts
+// ../../home/antigravity/deimon1999/Playas-Go/src/audioSystem.ts
 var RADIO_STATIONS = [
   {
     mode: 0,
@@ -53132,7 +53132,7 @@ var CoastalAudio = class {
   }
 };
 
-// src/weatherSystem.ts
+// ../../home/antigravity/deimon1999/Playas-Go/src/weatherSystem.ts
 var DAY_NIGHT_DURATION_SEC = 300;
 var NIGHT_DELIVERY_BONUS_MULT = 1.25;
 var SKY_CONDITIONS = {
@@ -53726,7 +53726,7 @@ var TropicalWeatherSystem = class {
   }
 };
 
-// src/coastalExpansion.ts
+// ../../home/antigravity/deimon1999/Playas-Go/src/coastalExpansion.ts
 var INK_MAT5 = new MeshBasicMaterial({ color: "#14121d", side: BackSide });
 function createInkOutline(geo, scale = 1.08) {
   const m = new Mesh(geo, INK_MAT5);
@@ -55246,7 +55246,7 @@ var CoastalExpansionManager = class {
   }
 };
 
-// src/coastalFeatures.ts
+// ../../home/antigravity/deimon1999/Playas-Go/src/coastalFeatures.ts
 function createBoatMesh(tintHex = "#ff4d3d", isCoastGuard = false) {
   const g = new Group();
   const outMat = getOutlineMaterial();
@@ -55611,7 +55611,7 @@ function createChopperMesh(tintHex = "#a855f7") {
   return g;
 }
 
-// src/coastalActivities.ts
+// ../../home/antigravity/deimon1999/Playas-Go/src/coastalActivities.ts
 var INK_MAT6 = new MeshBasicMaterial({ color: "#14121d", side: BackSide });
 function addOutline(mesh, scale = 1.07) {
   const out = new Mesh(mesh.geometry, INK_MAT6);
@@ -57365,7 +57365,7 @@ var CoastalActivitiesManager = class {
   }
 };
 
-// src/stadiumTournament.ts
+// ../../home/antigravity/deimon1999/Playas-Go/src/stadiumTournament.ts
 var TOURNAMENT_ROUNDS = [
   { round: 1, stageName: "Cuartos de Final", opponentName: "Barrio Sur FC", rivalColor: "#ff4d3d", aiSpeed: 6.2, prize: 4 },
   { round: 2, stageName: "Semifinal", opponentName: "Los Cangrejeros", rivalColor: "#f97316", aiSpeed: 7.1, prize: 7 },
@@ -57730,7 +57730,7 @@ var StadiumTournamentManager = class {
   }
 };
 
-// src/interiors.ts
+// ../../home/antigravity/deimon1999/Playas-Go/src/interiors.ts
 var INTERIOR_STAGE_X = -360;
 var INTERIOR_STAGE_Z = 0;
 var DEFAULT_HOME_STATE = {
@@ -58483,7 +58483,7 @@ var InteriorManager = class {
   }
 };
 
-// src/coliseum.ts
+// ../../home/antigravity/deimon1999/Playas-Go/src/coliseum.ts
 var ColiseumManager = class {
   active = false;
   wins = 0;
@@ -58822,7 +58822,7 @@ var ColiseumManager = class {
   }
 };
 
-// src/gameEngine.ts
+// ../../home/antigravity/deimon1999/Playas-Go/src/gameEngine.ts
 var VEHICLE_SPECS = {
   sedan: { label: "Sed\xE1n Coste\xF1o", maxSpeed: 26.2, accel: 33, turnRate: 3.35, radius: 1.5, halfWidth: 1.24, halfLen: 2.38, mass: 1.2, maxHp: 145 },
   hatchback: { label: "Hatchback Compacto", maxSpeed: 28.4, accel: 38, turnRate: 3.85, radius: 1.38, halfWidth: 1.06, halfLen: 1.92, mass: 1.02, maxHp: 135 },
@@ -59052,6 +59052,7 @@ var GameEngine = class {
   cullDist = 170;
   shadowFrameCounter = 0;
   shadowUpdateInterval = 3;
+  outlinesAppliedQuality = null;
   thermalDprScale = 1;
   vehicleOnlyColliders = [];
   policeHeli = null;
@@ -60125,7 +60126,8 @@ var GameEngine = class {
         this.renderer.shadowMap.needsUpdate = true;
       }
     }
-    this.shadowUpdateInterval = next.graphicsQuality === "alto" ? isCoarse ? 3 : 2 : isCoarse ? 4 : 3;
+    const thermalShadowBoost = this.thermalDprScale < 1 ? 2 : 0;
+    this.shadowUpdateInterval = (next.graphicsQuality === "alto" ? isCoarse ? 3 : 2 : isCoarse ? 4 : 3) + thermalShadowBoost;
     this.particleScale = next.particleDensity === "baja" ? 0.25 : next.particleDensity === "media" ? 0.6 : 1;
     this.weather.rainDensityScale = this.particleScale;
     const farDist = next.drawDistance === "corta" ? 210 : next.drawDistance === "media" ? 300 : 420;
@@ -60134,7 +60136,8 @@ var GameEngine = class {
     this.camera.updateProjectionMatrix();
     this.weather.fogDistanceScale = next.drawDistance === "corta" ? 1.32 : next.drawDistance === "media" ? 1 : 0.78;
     const showOutlines = next.graphicsQuality !== "bajo";
-    if (prevQ !== next.graphicsQuality || !showOutlines) {
+    if (this.outlinesAppliedQuality !== next.graphicsQuality || prevQ !== next.graphicsQuality) {
+      this.outlinesAppliedQuality = next.graphicsQuality;
       this.scene.traverse((obj) => {
         if (obj.name && obj.name.endsWith("_outline")) {
           obj.visible = showOutlines;
@@ -68408,7 +68411,7 @@ var GameEngine = class {
     ctx.restore();
   }
   render() {
-    if (this.renderer.shadowMap.enabled) {
+    if (this.renderer.shadowMap.enabled && !this.paused) {
       this.shadowFrameCounter++;
       if (this.shadowFrameCounter >= this.shadowUpdateInterval) {
         this.shadowFrameCounter = 0;
@@ -68772,7 +68775,7 @@ var GameEngine = class {
   }
 };
 
-// src/fairgroundMinigame.ts
+// ../../home/antigravity/deimon1999/Playas-Go/src/fairgroundMinigame.ts
 var WHEEL_SEGMENTS = [
   { label: "$10.00", cash: 10, xp: 36, color: "#ffbe0b", textColor: "#14121d" },
   { label: "$1.50", cash: 1.5, xp: 14, color: "#38bdf8", textColor: "#14121d" },
@@ -69624,7 +69627,7 @@ var FairgroundMinigameController = class {
   }
 };
 
-// src/photoMode.ts
+// ../../home/antigravity/deimon1999/Playas-Go/src/photoMode.ts
 var PHOTO_FILTERS = [
   { id: "normal", label: "Normal", cssFilter: "none" },
   { id: "tropical", label: "Atardecer Tropical", cssFilter: "saturate(1.38) contrast(1.08) sepia(0.18) hue-rotate(-6deg)" },
@@ -69778,7 +69781,7 @@ var PhotoModeController = class {
   }
 };
 
-// src/uiManager.ts
+// ../../home/antigravity/deimon1999/Playas-Go/src/uiManager.ts
 var VenueModalController = class {
   overlay;
   titleEl;
@@ -70565,8 +70568,8 @@ var VenueModalController = class {
   }
 };
 
-// src/updater.ts
-var APP_VERSION = "1.2.0";
+// ../../home/antigravity/deimon1999/Playas-Go/src/updater.ts
+var APP_VERSION = "1.2.1";
 var UPDATE_REPO = "deimon1999/playas-go-ota";
 var UPDATE_BRANCH = "main";
 var UPDATE_RAW_BASE = `https://raw.githubusercontent.com/${UPDATE_REPO}/${UPDATE_BRANCH}/`;
@@ -70820,7 +70823,7 @@ function reloadGame() {
   location.reload();
 }
 
-// src/main.ts
+// ../../home/antigravity/deimon1999/Playas-Go/src/main.ts
 var DEFAULT_SAVE = {
   schemaVersion: 2,
   bestCash: 0,
