@@ -1,0 +1,262 @@
+{
+  "version": "1.2.0",
+  "date": "2026-12-26",
+  "changelog": [
+    "Gráficos cel-shading mejorados (contornos por normales, agua con niebla y sol)",
+    "Mejor compatibilidad Android 11-15, icono adaptativo y vibración háptica",
+    "Modo foto con pellizco zoom y nuevos filtros, contador de FPS opcional",
+    "Sistema de actualizaciones incrementales OTA desde GitHub"
+  ],
+  "files": [
+    {
+      "path": "index.html",
+      "sha256": "f8a487ea4a2d9ffd9e853d7d70f886bd0b3ae42616fa78ab1e04b79c24d316f9",
+      "size": 90795
+    },
+    {
+      "path": "manifest.webmanifest",
+      "sha256": "04be21aa89665745d8a8dc6cfa1edb2ee22620a989dd13984797038b9af001bb",
+      "size": 1400
+    },
+    {
+      "path": "dist/bundle.js",
+      "sha256": "e30b5433501610bc5ec02d5ad4ea8253e0d2ad7f9b7f8a1e3127c86318c94bad",
+      "size": 2924406
+    },
+    {
+      "path": "assets/audio/radio_chicha.mp3",
+      "sha256": "fed04b1c4c91decae2450e6d5c2c8ec047845429123f94cee7f2deaddf7e0d87",
+      "size": 492326
+    },
+    {
+      "path": "assets/audio/radio_cumbia.mp3",
+      "sha256": "023afbde9ce47976d5459d787d4fddf3a8243a8a2558e7e4c826d539cd2deee6",
+      "size": 492326
+    },
+    {
+      "path": "assets/audio/radio_electro.mp3",
+      "sha256": "bf77392cf412ba0a6c13524d880aaf7000a40ee167f4be45723a9869214ba3c3",
+      "size": 474278
+    },
+    {
+      "path": "assets/audio/radio_rockola.mp3",
+      "sha256": "e662b673480c3460af200670f00cf51968b0fc83dddfc9a3837089f68c24c6aa",
+      "size": 492326
+    },
+    {
+      "path": "assets/audio/radio_salsa.mp3",
+      "sha256": "234fa60236220f1185698f025ed290d2a178724bca16d6f58c1e86676c0a2ff4",
+      "size": 492326
+    },
+    {
+      "path": "assets/audio/radio_surf.mp3",
+      "sha256": "6fcbb8268364a6951486d600b32a3b1c18ad53e823d33b9a67860698faff2033",
+      "size": 483110
+    },
+    {
+      "path": "assets/audio/radio_urbano.mp3",
+      "sha256": "2c2ea08a2d5883bf2a504d3f8511ad04eaaa5d74448d591e3039bd7a8ff95b8f",
+      "size": 492326
+    },
+    {
+      "path": "assets/audio/sfx_alert.wav",
+      "sha256": "b65361d4153370b26d4f60418c5cc1db552c93e31b7c693a53f05852a313044c",
+      "size": 21212
+    },
+    {
+      "path": "assets/audio/sfx_cash.wav",
+      "sha256": "601dbc81946723e49d3f60624253b09e818cbd0f0f9e46f45827cef0dc72d2c0",
+      "size": 24298
+    },
+    {
+      "path": "assets/audio/sfx_crash.wav",
+      "sha256": "beaf3558b6620d9a4d19167b737dd6bdd9ec2f6488f84697ab0bd6c23635d76b",
+      "size": 18566
+    },
+    {
+      "path": "assets/audio/sfx_engine.wav",
+      "sha256": "ba3fca92458b22cf1fb416b10bc9d5f775ac92600ab26d577d9254b8a1d091b2",
+      "size": 44144
+    },
+    {
+      "path": "assets/audio/sfx_hijack.wav",
+      "sha256": "cba6c1e4dca97fd62036d158113af265dffb22ef65d19d781ba0af54bf524e4b",
+      "size": 15038
+    },
+    {
+      "path": "assets/audio/sfx_horn.wav",
+      "sha256": "f911b4996f68a12934baf08568b23958279d015e785cbf7552321348ac3b6c45",
+      "size": 15920
+    },
+    {
+      "path": "assets/audio/sfx_jump.wav",
+      "sha256": "391eb1b0dcf787bb676db86e1cfe2ee6e87922138630857755838a48fa87063f",
+      "size": 19888
+    },
+    {
+      "path": "assets/audio/sfx_ring.wav",
+      "sha256": "9fa967668272a3a57d251cebebe1f73e585f54a0319e657d0e02a27468a43355",
+      "size": 31796
+    },
+    {
+      "path": "assets/audio/sfx_siren.wav",
+      "sha256": "3706d49d00090d7e4424ccd1c6015feaf665f46fd0cc470bf55f35cf981ea0df",
+      "size": 52964
+    },
+    {
+      "path": "assets/audio/sfx_upgrade.wav",
+      "sha256": "bdf172a834358e930df8a4595e23ee496f596a6b5f762d56664b9bd439d46b9d",
+      "size": 24740
+    },
+    {
+      "path": "assets/fonts/Bangers-Regular.ttf",
+      "sha256": "4160a7311de9342674cce9160cde9fcbb30f48190397d86ff1b70b455af65824",
+      "size": 93148
+    },
+    {
+      "path": "assets/fonts/OFL.txt",
+      "sha256": "0e46be800f72df6aa97e43c8c2cddb953c5ca9321c5a397ba853651e074200ac",
+      "size": 4372
+    },
+    {
+      "path": "assets/fonts/VarelaRound-Regular.ttf",
+      "sha256": "e1e47eb66dbc2ddc106661338e712d9176c9e83c669a82fde155324823d03aa2",
+      "size": 132748
+    },
+    {
+      "path": "assets/icons/apple-touch-icon.png",
+      "sha256": "754da132fe76555c8d92014fa4fafe736c5e5cfe6b17d405d348a7288ba067fb",
+      "size": 77799
+    },
+    {
+      "path": "assets/icons/favicon.png",
+      "sha256": "ae6b2bbf0d26c2e30ba81e7df8b60b920197079e817e90a4dbf419fd02d52b3b",
+      "size": 11243
+    },
+    {
+      "path": "assets/icons/ic_launcher.png",
+      "sha256": "af4a63d3a1dbd5199b0ff2eda51b66e65d6a0383d4e52ef657552528a93186c6",
+      "size": 554724
+    },
+    {
+      "path": "assets/icons/icon-1024.png",
+      "sha256": "117ded24dae50726c541a0009d850f406c539ca582f94620ea63c4b8b5510140",
+      "size": 2057405
+    },
+    {
+      "path": "assets/icons/icon-144.png",
+      "sha256": "58b52083f69d882d437aa66a0d8453db7f92cd123c03c165559de48cfa05627d",
+      "size": 51312
+    },
+    {
+      "path": "assets/icons/icon-180.png",
+      "sha256": "754da132fe76555c8d92014fa4fafe736c5e5cfe6b17d405d348a7288ba067fb",
+      "size": 77799
+    },
+    {
+      "path": "assets/icons/icon-192.png",
+      "sha256": "fe34f5689cebf4560a9e38f6404ff6a8ecd867e6a7b3b0e1c6d43f5409be88e6",
+      "size": 87552
+    },
+    {
+      "path": "assets/icons/icon-48.png",
+      "sha256": "44e922d748ab5a16eda38ace3c933fbb1a165885047547bcd4613ddefb12f6f5",
+      "size": 6591
+    },
+    {
+      "path": "assets/icons/icon-512-maskable.png",
+      "sha256": "e97e7203700bf1bdbc28726f51138d8596a18d3d848ca8d95b0022bf285dda64",
+      "size": 408336
+    },
+    {
+      "path": "assets/icons/icon-512.png",
+      "sha256": "af4a63d3a1dbd5199b0ff2eda51b66e65d6a0383d4e52ef657552528a93186c6",
+      "size": 554724
+    },
+    {
+      "path": "assets/icons/icon-64.png",
+      "sha256": "ae6b2bbf0d26c2e30ba81e7df8b60b920197079e817e90a4dbf419fd02d52b3b",
+      "size": 11243
+    },
+    {
+      "path": "assets/icons/icon-72.png",
+      "sha256": "20a847a313702de32d41dcdcf98967841fcc2c00c1c8d767d125aa17a20a0fec",
+      "size": 14067
+    },
+    {
+      "path": "assets/icons/icon-96.png",
+      "sha256": "5640b954f86aeb8e2410cc80133fa5a11bd0d7711be2addc59f9888a7d0bb53c",
+      "size": 23985
+    },
+    {
+      "path": "assets/models/bus_urban.glb",
+      "sha256": "ec5e1ac39035da7871bb5f32ef7733149736bfbf5e6bab7ef07171947cd5068a",
+      "size": 59776
+    },
+    {
+      "path": "assets/models/car_pickup.glb",
+      "sha256": "5d4237424922d250ca3deb1cf9a2a6ebc1916e99f48aafb0f3ae6a9c304c4bf9",
+      "size": 93732
+    },
+    {
+      "path": "assets/models/car_police.glb",
+      "sha256": "e4368138fb1422391c28dfb1208641366b4966396c1d0191954c433c09020099",
+      "size": 73152
+    },
+    {
+      "path": "assets/models/car_sedan.glb",
+      "sha256": "26142417d34edd60c26450b87126c0e4158e3723519d230d7304b79f2fec50e6",
+      "size": 56364
+    },
+    {
+      "path": "assets/models/car_sport.glb",
+      "sha256": "e0e2911ebee60d91de730dc6036eed85b128091213c7b16eeb730a3d8883f30c",
+      "size": 70484
+    },
+    {
+      "path": "assets/models/car_taxi.glb",
+      "sha256": "36de580b1edab7932c687145e47169f63342dabaf27066442c5076b9c89aa61e",
+      "size": 64660
+    },
+    {
+      "path": "assets/models/fair_tent.glb",
+      "sha256": "4d4364a6d837011b49569a1fa3a48e5f41e34f60402d7771ab5a789919f1e27b",
+      "size": 70760
+    },
+    {
+      "path": "assets/models/food_stall.glb",
+      "sha256": "3582a697af4d9ff190801613e132a7f9dcd6fae91348afb119212b8767118a7a",
+      "size": 16524
+    },
+    {
+      "path": "assets/models/hero.glb",
+      "sha256": "89bfdab7a0ac8ab7fd2e6014718fb916b8a9ba1fe214d27563ed18bbde0cc416",
+      "size": 61724
+    },
+    {
+      "path": "assets/models/mini_kart.glb",
+      "sha256": "dd3cd30a3fe291010ccc211ccfe4e45be4bcb1ba65a96e0ed77fda357f9846ac",
+      "size": 79480
+    },
+    {
+      "path": "assets/models/moto_delivery.glb",
+      "sha256": "7d4ee8b9c2e7f635f5c7a28930680e31f7cb35d0bb92cb6abc1c48713a1f75c6",
+      "size": 39820
+    },
+    {
+      "path": "assets/models/palm_tree.glb",
+      "sha256": "76f433febbdba2434f8820faf5d4ed1cc2cfd3b086ae320b4cb82cffe628e184",
+      "size": 37248
+    },
+    {
+      "path": "assets/models/skateboard.glb",
+      "sha256": "89d85421908b28f7a50b5a17947eb32a35b454d72b9325ebb2e68b0931063279",
+      "size": 43588
+    },
+    {
+      "path": "assets/models/van_delivery.glb",
+      "sha256": "455618a9fb450932c4ddcb1f80a4751e61c27905f5177ec2ff4e07aa5225a1b3",
+      "size": 77252
+    }
+  ]
+}
